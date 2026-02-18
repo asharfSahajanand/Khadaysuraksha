@@ -39,7 +39,11 @@
      
     <meta name="theme-color" content="#0BCBFF" />
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17959061602"></script>
+    <script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script>
+ 
+
+
+      <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17959061602"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
@@ -47,15 +51,17 @@
 
         gtag('config', 'AW-17959061602');
     </script>
-     <!-- Google tag (gtag.js) -->
-    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-8WGTMDLSG8"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5XP58LXF6R"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
 
-        gtag('config', 'G-8WGTMDLSG8');
-    </script>   -->
+        gtag('config', 'G-5XP58LXF6R');
+    </script>
+    <script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script>
+ 
 
     <link rel="preconnect" href="https://fonts.googleapis.com/">
     <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
@@ -64,40 +70,41 @@
     
 
     
-      <script type="text/javascript">
-        function reward(event, url, type) {
-            document.querySelector(".body-loading").style.display = "flex";
-            setTimeout(function () {
-                showTip(url, type);
-            }, 5000);
+       <script type="text/javascript"> 
+    function reward(event, url, type) {
+        document.querySelector(".body-loading").style.display = "flex";
+          setTimeout(function(){
+            showTip(url, type);
+          } , 5000);
+    }
+    function showTip(url, type) { 
+fbq('track', 'Lead');
+        document.querySelector(".body-loading .loader").style.display = "none";
+        document.querySelector(".tooltip").style.display = "block";
+        let text = type === "apple" ? "App Store" : "Google Play";
+        document.querySelector(".tooltip .tooltip-text p span").innerHTML = text;
+        document.querySelector(".tooltip-button-continue").href = url;
+        document
+            .querySelector(".tooltip-button-cancel")
+            .addEventListener("click", function () {
+                document.querySelector(".body-loading").style.display = "none";
+                window.location.reload();
+            });
+        document
+            .querySelector(".tooltip-button-continue")
+            .addEventListener("click", function () {
+                document.querySelector(".body-loading").style.display = "none";
+            });
+
+
+        try{
+          console.log("Conversion Tracked");
+        }catch(e){
+          console.log(e);
         }
-        function showTip(url, type) {
-            document.querySelector(".body-loading .loader").style.display = "none";
-            document.querySelector(".tooltip").style.display = "block";
-            let text = type === "apple" ? "App Store" : "Google Play";
-            document.querySelector(".tooltip .tooltip-text p span").innerHTML = text;
-            document.querySelector(".tooltip-button-continue").href = url;
-            document
-                .querySelector(".tooltip-button-cancel")
-                .addEventListener("click", function () {
-                    document.querySelector(".body-loading").style.display = "none";
-                    window.location.reload();
-                });
-            document
-                .querySelector(".tooltip-button-continue")
-                .addEventListener("click", function () {
-                    document.querySelector(".body-loading").style.display = "none";
-                });
+    }
+   </script> 
 
-
-             try {
-                gtag('event', 'conversion', { 'send_to': 'AW-17959061602/FmvxCNjmgPobEOKQxvNC' });
-            } catch (e) {
-                console.log(e);
-            }
-        }
-
-    </script>
 
 
 <!-- Event snippet for Conversion conversion page
@@ -111,7 +118,7 @@ function gtag_report_conversion(url) {
   };
   gtag('event', 'conversion', {
        'send_to': 'AW-17959061602/FmvxCNjmgPobEOKQxvNC',
-      'value': 1,
+      'value': 1.0,
       'currency': 'INR',
       'event_callback': callback
   });
